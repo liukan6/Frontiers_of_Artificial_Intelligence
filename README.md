@@ -1,4 +1,4 @@
-# [MNIST Handwritten Digit Recognition](https://github.com/liukan6/Frontiers_of_Artificial_Intelligence)
+# MNIST Handwritten Digit Recognition
 
 **A LeNet-style neural network built from scratch with NumPy.** This project trains a model to recognize handwritten digits from MNIST and implements the forward and backward passes for its core layers without using a deep-learning framework.
 
